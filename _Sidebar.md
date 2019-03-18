@@ -1,1 +1,2 @@
-*[#Getting-Started]
+[Contents](#Contents)<br />
+[Getting Started](#Getting-Started)
