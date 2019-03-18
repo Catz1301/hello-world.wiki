@@ -21,6 +21,7 @@ Welcome to the hello-world wiki!
 <br />
 <br />
 
+# Getting Started
 1.1
 -----
 # Things Needed
